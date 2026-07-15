@@ -1,0 +1,42 @@
+<section className="signup">
+
+  <div className="signup-card">
+
+    <h2>Create Your Account</h2>
+
+    <p>Join the X-Hub Student Community</p>
+
+    <input
+      type="text"
+      placeholder="Full Name"
+    />
+
+    <input
+      type="email"
+      placeholder="University Email"
+    />
+
+    <input
+      type="text"
+      placeholder="University Name"
+    />
+
+    <input
+      type="password"
+      placeholder="Password"
+    />
+
+    <input
+      type="password"
+      placeholder="Confirm Password"
+    />
+
+    <button>Create Account</button>
+
+    <p className="login-link">
+      Already have an account? <span>Login</span>
+    </p>
+
+  </div>
+
+</section>
